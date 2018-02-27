@@ -7,3 +7,5 @@ rotation 1
 ![](https://github.com/wrafab/bongerse/blob/gh-pages/w16.JPG) ![](https://github.com/wrafab/bongerse/blob/gh-pages/IMG_2666.JPG)
 ![](https://github.com/wrafab/bongerse/blob/gh-pages/w17.JPG) ![](https://github.com/wrafab/bongerse/blob/gh-pages/IMG_2667.JPG)
 ![](https://github.com/wrafab/bongerse/blob/gh-pages/IMG_2669.JPG) ![](https://github.com/wrafab/bongerse/blob/gh-pages/IMG_2670.JPG)
+![](https://github.com/wrafab/bongerse/blob/gh-pages/IMG_2671.JPG) ![](https://github.com/wrafab/bongerse/blob/gh-pages/IMG_2672.JPG)
+![](https://github.com/wrafab/bongerse/blob/gh-pages/IMG_2673.JPG)
