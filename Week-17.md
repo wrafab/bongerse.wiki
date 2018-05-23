@@ -1,4 +1,4 @@
-rotation 7
+rotation 8
 
 We created inlay cutting boards using a CNC router to cut out the wood ignorer to get the design we wanted. I learned the different bits you could use affected the detail and cleanness of the cuts you made.
 
